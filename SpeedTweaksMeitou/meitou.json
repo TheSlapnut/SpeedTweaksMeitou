@@ -1,0 +1,8 @@
+{
+  "id": "speed-tweaks",
+  "version": "1.0.0",
+  "apiVersion": 9,
+  "gameVersion": ">=0.58.0",
+  "assemblies": ["SpeedTweaksMeitou.dll"],
+  "entry": "SpeedTweaksMeitou.SpeedTweaksMod"
+}
