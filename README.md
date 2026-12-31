@@ -54,4 +54,9 @@ Then copy `SpeedTweaksMeitou\source\bin\Release\net11.0\SpeedTweaksMeitou.dll` i
 - Original mod: [SpeedTweaks (RE_Kenshi)](https://steamcommunity.com/sharedfiles/filedetails/?id=3728608989) by **requizm**. This rewrite was
   made with their permission.
 
-No open-source license is given here. For any use beyond playing the mod, ask the original author too.
+## License
+
+The port's own code (`SpeedTweaksMeitou\source` and `SpeedTweaksMeitou.dll`) is under the GNU General Public License, version 3 or, at your
+option, any later version. The text is in [LICENSE](LICENSE).
+
+It does not cover requizm's original SpeedTweaks plugin, which is not included here.
